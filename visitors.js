@@ -3,7 +3,7 @@
 (function () {
   var COUNTER = 'https://abacus.jasoncameron.dev/', KEY = 'p2356a7407f2c/visitors', SEEN = 'visited:p2356a7407f2c';
   var line = document.querySelector('.visitors');
-  if (!line || location.hostname !== 'awad2060.github.io') return;
+  if (!line || location.hostname !== 'mostafa-abdo.com') return;
 
   var seen = false;
   try { seen = localStorage.getItem(SEEN) === '1'; } catch (e) {}
