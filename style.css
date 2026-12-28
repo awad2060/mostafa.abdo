@@ -139,16 +139,8 @@ header a:hover,
   width: 3rem;
   border-radius: 50%;
 }
-.brand strong,
-.brand small {
-  display: block;
-}
 .brand strong {
   color: var(--blue);
-}
-.brand small {
-  font-size: .9rem;
-  color: var(--soft);
 }
 nav {
   display: flex;
