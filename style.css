@@ -181,7 +181,7 @@ nav {
   display: inline;
 }
 
-/* المقدمة: صورة المؤتمر تذوب في الأزرق جهة العنوان */
+/* المقدمة: الصورة تذوب في الأزرق جهة العنوان */
 .hero {
   position: relative;
   display: grid;
@@ -198,11 +198,10 @@ nav {
   width: 56%;
   height: 100%;
   object-fit: cover;
-  object-position: 0 30%;
-  mask-image: linear-gradient(var(--toward), transparent, #000 40%);
+  object-position: 60% 0;
+  mask-image: linear-gradient(var(--toward), transparent, #000 14%);
 }
 [dir=ltr] .hero > img {
-  object-position: 30% 30%;
   mask-image: linear-gradient(to right, transparent, #000 22%);
 }
 .hero .wrap {
@@ -212,14 +211,6 @@ nav {
   max-width: min(29rem, 35vw);
   font-size: clamp(2.1rem, 3.5vw, 3.2rem);
   font-weight: 700;
-}
-.caption {
-  position: absolute;
-  bottom: 0;
-  inset-inline-end: 0;
-  padding: .2rem .9rem;
-  background: rgba(10, 22, 60, .8);
-  font-size: .9rem;
 }
 .about {
   display: grid;
@@ -347,7 +338,7 @@ section {
 /* البرامج */
 .software {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
   gap: 1.5rem;
 }
 .screen {
@@ -656,7 +647,7 @@ footer {
     inset-block: 0 auto;
     width: 100%;
     height: 21rem;
-    object-position: 22% 30%;
+    object-position: 70% 0;
     mask-image: linear-gradient(#000 60%, transparent);
   }
   .hero .wrap {
